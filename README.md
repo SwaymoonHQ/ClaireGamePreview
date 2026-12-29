@@ -1,24 +1,25 @@
 # Claire 预览版
 
-**[下载 Claire 0.16.2 预览版](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/Claire-0.16.2-preview.zip)**（250 MB，Windows 10 / 11，64 位）
+**[下载 Claire 0.17.0 预览版](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/Claire-0.17.0-preview.zip)**（250 MB，Windows 10 / 11，64 位）
 
 解压整个文件夹，双击 `Claire.exe`。不用安装，不用联网，依赖都在包里。
 
 Windows 提示“已保护你的电脑”时，点“更多信息 → 仍要运行”（预览版没有签名）。
 
-- 五个工作日、最后十分钟和全部结局都能玩到，第一次走完大约四五十分钟；哪段不想玩，暂停菜单里可以跳过，按住 A 或空格可以快进
-- 从 0.15 升级上来，没走完的进度会从那天早上重新开始
+- 五天的剧情、最后十分钟和六个结局全部重写。整局只有点、拖、切、拉，不用打字
+- 哪段不想玩，暂停菜单里可以跳过；按住 A 或空格可以快进
+- 从 0.16 升级上来，没走完的进度会从星期一重新开始，拿过的结局留着
+- 把声音打开。用鼠标、键盘或手柄都能玩，选项可以用十字键选；按 Esc 或手柄的菜单键暂停，里面能调文字大小
 - 有几张照片是占位图，角上写着“需替换”
-- 用鼠标、键盘或手柄都能玩，选项可以用十字键选；按 Esc 或手柄的菜单键暂停，里面能调文字大小
 - 进度自动保存，下次打开接着玩
 - 这一版不带模型，和 Claire 的自由聊天是写好的内容
 - 第三方许可在压缩包的 `resources/licenses`
 
-SHA-256：`646a370d00d03fcf429245f8aa605ecb5f4e73745a90722be655df4e951606c2`
+SHA-256：`1c1585e11c50cb5d670a40d86f28741dd771a780573b501229e2f4a5df3334ea`
 
-## 星期四试玩
+## 星期四试玩（旧）
 
-单独的一小段，约四分钟，和上面的预览版互不影响，存档也分开放。分成两个包：
+0.16.2 时的试玩，剧情已经并进 0.17.0。单独的一小段，约四分钟，和上面的预览版互不影响，存档也分开放。分成两个包：
 
 1. **[游戏](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/thursday/Claire-thursday-1-game.zip)**（176 MB）
 2. **[模型](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/thursday/Claire-thursday-2-model.zip)**（495 MB，Qwen3.5-0.8B，Apache-2.0）
