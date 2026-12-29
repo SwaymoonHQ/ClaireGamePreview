@@ -16,4 +16,22 @@ Windows 提示“已保护你的电脑”时，点“更多信息 → 仍要运�
 
 SHA-256：`d9e77db0476cc0ba897d89dc3a694f4685a03a39f918d7874b406b2ba701cc16`
 
+## 星期四试玩
+
+单独的一小段，约四分钟，和上面的预览版互不影响，存档也分开放。分成两个包：
+
+1. **[游戏](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/thursday/Claire-thursday-1-game.zip)**（176 MB）
+2. **[模型](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/thursday/Claire-thursday-2-model.zip)**（495 MB，Qwen3.5-0.8B，Apache-2.0）
+
+两个都解压到**同一个地方**，会合成一个 `Claire-0.16.2-thu` 文件夹，双击里面的 `Claire.exe`。只装游戏也能玩完，装了模型才是完整的。
+
+- 要用键盘打字，把声音打开，最好戴耳机。这一段不支持手柄
+- 按 Esc 暂停，按 Alt+F4 退出
+- 不联网，打的字只在你的电脑上用
+
+SHA-256：
+
+- 游戏 `32ab4feda7aaf514a1fb7bea50b8838e2a479bb015ebcb3dfc2b77e6cbf7974a`
+- 模型 `28a97c7122823d5fb3cb7073aa6cc741e84b19ec68901138a6f1e04a72503f03`
+
 © 2026 可游互动 Koyo Interaction · 摇月 Swaymoon 版权所有
