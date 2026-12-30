@@ -17,6 +17,16 @@ Windows 提示“已保护你的电脑”时，点“更多信息 → 仍要运�
 
 SHA-256：`1c1585e11c50cb5d670a40d86f28741dd771a780573b501229e2f4a5df3334ea`
 
+## 星期一试玩 0.17.1-Day1demo
+
+**[下载 Claire 0.17.1-Day1demo](https://github.com/SwaymoonHQ/ClaireGamePreview/raw/main/Claire-0.17.1-Day1demo.zip)**（250 MB，Windows 10 / 11，64 位）
+
+星期一的七幕重新校订过，其余几天和 0.17.0 一样。解压整个文件夹，双击 `Claire.exe`，玩法和上面的预览版相同。
+
+- 和上面的 0.17.0 预览版共用一份存档
+
+SHA-256：`e92dccccba2afdfd80bfeeb211044ac280587681acabc10bcb6a927ed5a12e60`
+
 ## 星期四试玩（旧）
 
 0.16.2 时的试玩，剧情已经并进 0.17.0。单独的一小段，约四分钟，和上面的预览版互不影响，存档也分开放。分成两个包：
